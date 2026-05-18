@@ -1,0 +1,679 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    border: solid 2px  rgb(234, 232, 232);
+    /* position: fixed; */
+    width: 100%;
+    background-color:  rgb(234, 232, 232);
+    border-color: transparent;
+    /* position: relative; */
+
+    ul{
+        display: flex;
+    }
+
+    li{
+        list-style: none;
+    }
+
+    a{
+        text-decoration: none;
+        color: #000000;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 0.9em;
+        position: relative;
+    }
+}
+
+nav ul li a::after{
+    content: "";
+    background-color: #000000;
+    /* width: 100%; */
+    height: 2px;
+    position: absolute;
+    margin-top: 22px;
+    right: 12px; 
+}
+
+nav ul li a:hover::after{
+    width: 70%;
+}
+
+.lams{
+    padding-top: 30px;
+    padding-bottom: 20px;
+    padding-left: 25px;
+}
+
+ul li i{
+    font-size: 20px;
+}
+
+.yct{
+    gap: 40px;
+    padding-top: 35px;
+}
+
+.lead{
+    gap: 30px;
+    padding-top: 33px;
+    padding-right: 30px;
+}
+
+.two{
+    background-color: rgb(234, 232, 232);
+    width: 100%;
+    height: 120vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.itel{
+    padding-top: 220px;
+    padding-left: 80px;
+
+    .sheriff{
+        height: 30px;
+        width: 130px;
+        font-weight: 600;
+        border-color: transparent;
+        background-color: rgb(252, 205, 88);
+        border-radius: 40px
+    }
+
+    h1{
+        font-size: 4em;
+        font-weight: 400;
+        font-family: sans-serif   
+    }
+
+    p{
+        font-size: 1.8em;
+        font-family: sans-serif;
+    }
+    small{
+        font-size: 0.8em;
+        font-family: sans-serif;
+        font-weight: 550;
+    }
+}
+
+.pixel{
+    padding-top: 90px;
+    padding-right: 50px;
+}
+
+.viju{
+    width: 620px;
+}
+
+.three{
+    background-color: #fff;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    display: flex;
+    /* padding-left: 40px; */
+    gap: 55px;
+    justify-content: center;
+}
+
+.fourth{
+    /* background-color: #fff; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding-left: 70px;
+    padding-right: 42px;
+    padding-bottom: 70px;
+
+    .tap{
+        position: relative;
+    }
+    .bat{
+        position: absolute;
+        top: 260px;
+        left: 30px;
+        width: 190px;
+        height: 48px;
+        border-radius: 40px;
+        border-color: transparent;
+    }
+
+    .pap{
+        position: relative;
+    }
+    .cat{
+        position: absolute;
+        top: 260px;
+        left: 30px;
+        width: 190px;
+        height: 48px;
+        border-radius: 40px;
+        border-color: transparent;
+    }
+
+    .map{
+        position: relative;
+    }
+    .mat{
+        position: absolute;
+        top: 260px;
+        left: 30px;
+        width: 190px;
+        height: 48px;
+        border-radius: 40px;
+        border-color: transparent;
+    }
+}
+
+.akpan{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 90px;
+    padding-right: 75px;
+
+    ul{
+        display: flex;
+        padding-top: 15px;
+        gap: 50px;
+        font-family: sans-serif;
+        font-size: 0.9em;
+        font-weight: 550;
+        color: rgb(145, 141, 141);
+    }
+
+    li{
+        list-style: none;
+    }
+
+    a{
+        text-decoration: none;
+        color: rgb(145, 141, 141);
+    }
+
+    h3{
+        font-family: sans-serif;
+        font-size: 2.3em;
+        font-weight: 500;
+    }
+}
+
+.abadiye{
+    display: flex;
+    gap: 40px;
+    padding-top: 50px;
+    padding-left: 85px;
+
+    .pant{
+        display: flex;
+        justify-content: space-between;
+        font-family: sans-serif;
+        font-weight: 525;
+        color: rgb(145, 141, 141);
+        padding-top: 10px;
+    }
+
+    p{
+        /* color: blue; */
+        padding-top: 10px;
+        font-family: sans-serif;
+    }
+
+    h5{
+        font-family: sans-serif;
+        font-size: 0.9em;
+        font-weight: 400;
+        padding-top: 10px;
+    }
+
+    .octo{
+        display: flex;
+        gap: 10px;
+        font-family: sans-serif;
+    }
+}
+
+.sixth{
+    position: relative;
+
+    .eva{
+        position:absolute;
+        top: 400px;
+        left: 80px;
+    }
+
+    /* .binn{
+        width: 100%;
+    } */
+
+    h1{
+        color: #fff;
+        font-size: 2.3em;
+        font-weight: 400;
+        font-family: sans-serif   
+    }
+
+    p{
+        color: #fff;
+        font-size: 1.8em;
+        font-family: sans-serif;
+    }
+
+    small{
+        color: #fff;
+        font-size: 0.8em;
+        font-family: sans-serif;
+        font-weight: 550;
+    }
+
+    b.sammy{
+        height: 35px;
+        width: 140px;
+        font-weight: 600;
+        border-color: transparent;
+        background-color: rgb(252, 205, 88);
+        border-radius: 40px
+    }
+}
+
+.seven{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding-top: 80px;
+    padding-bottom: 30px;
+
+    .memento{
+        position: relative;
+    }
+    .memet{
+        position: absolute;
+        top: 335px;
+        left: 50px;  
+    }
+
+    .oye{
+        position: relative;
+    }
+    .moye{
+        position: absolute;
+        top: 335px;
+        left: 50px;
+    }
+
+    .ice{
+        position: relative;
+    }
+    .mice{
+        position: absolute;
+        top: 335px;
+        left: 50px;
+    }
+
+    img{
+        height: 400px;
+        width: 350px;
+    }
+
+    button{
+        width: 250px;
+        height: 65px;
+        color: #000000;
+        font-family: sans-serif;
+        font-size: 1.2em;
+        font-weight: 550;
+        text-align: center;
+        background-color: #fff;
+        border-color: transparent;
+    }
+}
+
+.eight{
+    padding-top: 60px;
+    padding-left: 80px;
+    padding-bottom: 30px;
+    /* padding-right: ; */
+    h1{
+        font-family: sans-serif;
+        padding-bottom: 30px;
+        font-weight: 400;
+    }
+
+    .piton{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 100px;
+    }
+    .intmaa{
+        width: 635px;
+        height: 620px;
+    }
+    .mercy{
+        padding-top: 100px;
+        width: 250px;
+    }
+
+    .panttt{
+        display: flex;
+        justify-content: space-between;
+        font-family: sans-serif;
+        font-weight: 525;
+        color: rgb(145, 141, 141);
+        padding-top: 10px;
+    }
+    h5{
+        font-family: sans-serif;
+        font-size: 0.9em;
+        font-weight: 400;
+        padding-top: 10px;
+    }
+    p{
+        padding-top: 10px;
+        font-family: sans-serif;
+    }
+    .octorrr{
+        display: flex;
+        gap: 10px;
+        font-family: sans-serif;
+    }
+
+}
+
+.nine{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 80px;
+
+    .dismiss{
+        display: flex;
+        justify-content: space-between;
+        padding-right: 75px;
+    }
+
+    h3{
+    font-size: 0.9em;
+    font-family: sans-serif;
+    padding-top: 15px;
+    }
+
+    .abel{
+        display: flex;
+        gap: 40px;
+    }
+
+    .pant{
+        display: flex;
+        justify-content: space-between;
+        font-family: sans-serif;
+        font-weight: 525;
+        color: rgb(145, 141, 141);
+        padding-top: 10px;
+    }
+
+    p{
+        /* color: blue; */
+        padding-top: 10px;
+        font-family: sans-serif;
+    }
+
+    h5{
+        font-family: sans-serif;
+        font-size: 0.9em;
+        font-weight: 400;
+        padding-top: 10px;
+    }
+
+    .octo{
+        display: flex;
+        gap: 10px;
+        font-family: sans-serif;
+    }
+
+}
+
+.ten{
+    padding-top: 30px;
+    padding-bottom: 100px;
+    padding-left: 80px;
+
+    .jayz{
+        display: flex;
+        justify-content: space-between;
+        padding-right: 70px;
+    }
+
+    .ojota{
+        display: flex;
+        flex-wrap: wrap;
+        padding-top: 40px;
+        gap: 33px;
+        /* justify-content: center; */
+        
+    }
+
+    h3{
+        font-size: 0.9em;
+        font-family: sans-serif;
+        padding-top: 15px;
+    }
+    .wind{
+        display: flex;
+        gap: 30px;
+        padding-top: 20px;
+        /* justify-content: space-between; */
+    }
+    small{
+        font-family: sans-serif;
+        font-weight: 525;
+        color: rgb(145, 141, 141);
+    }
+    p{
+        color: #4a4747;
+        font-family: sans-serif;
+        padding-top: 10px;
+    }
+}
+
+.eleven{
+    border: 2px solid transparent;
+    background-color: rgb(228, 226, 226);
+    padding-top: 90px;
+    padding-left: 80px;
+    width: 100%;
+    height: 95vh;
+    display: flex;
+    gap: 100px;
+    font-family: sans-serif;
+
+    h2{
+        padding-top: 5px;
+        font-family: sans-serif;
+        font-size: 1em;
+    }
+
+    .tupac{
+        padding-top: 30px;
+        line-height: 30px;
+    }
+    small{
+        font-size: 0.8em;
+    }
+
+    .llll{
+        display: flex;
+        gap: 30px;
+    }
+
+    ul{
+        list-style: none;
+        padding-top: 20px;
+    }
+    
+    a{
+        text-decoration: none;
+        color: #000000;
+        font-size: 0.8em;
+        line-height: 45px;
+    }
+
+    .clocks{
+        padding-top: 30px;
+    }
+
+    .sabali{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        font-size: 0.8em;
+    }
+    .sabaly{
+        display: flex;
+        /* justify-content: center; */
+        padding-left: 50px;
+        padding-top: 10px;
+        gap: 20px;
+        font-size: 0.8em;
+    }
+
+    .place{
+        display: flex;
+        justify-content: space-around;
+    }
+
+    input[type=email]{
+        width: 190px;
+        height: 50px;
+        padding-left: 10px;
+        color: #999898;
+        border-color: transparent;
+    }
+
+    input[type=text]{
+        width: 50px;
+        height: 50px;
+        font-size: 1em;
+        font-weight: 550;
+        font-family: sans-serif;
+        border-color: transparent;
+    }
+
+    .sabali i{
+        font-size: 35px;
+    }
+    .sabaly i{
+        font-size: 30px;
+    }
+}
+
+@media(width <= 580px){
+    .two .itel h1{
+       font-size: 1.5em;
+    }
+    .two .itel p{
+        font-size: 1.3em;
+    }
+    .two{
+        margin-left: -60px;
+        flex-direction: column;
+    }  
+    .itel{
+        margin-top: -100px;
+    }  
+
+    .two{
+        background-color: rgb(234, 232, 232);
+        width: 450px;
+        height: 400px;
+    }
+
+    .pixel{
+        /* padding-top: 10px; */
+    }
+
+    .viju{
+        width: 250px;
+        margin-bottom: 250px;
+        margin-left: -50px;
+    }
+}
+
+@media(width <= 580px){
+    .fourth{
+        flex-direction: column;
+        padding-left: 22px;
+    }
+}
+
+@media(width <= 580px){
+    .binn{
+        /* height: 300px; */
+    }
+    .eva{
+        /* left: 2px; */
+        h1{
+            font-size: 1em;
+        }
+    }
+}
+
+@media(width <= 580px){
+    .akpan{
+        display: block;
+    }
+    h3{
+        font-size: 5em;
+    }
+}
+
+@media(width <= 580px){
+    .seven{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@media(width > 580px) and (width <= 1200px){
+    .seven{
+        flex-direction: column;
+        align-items: center;
+    }
+    button{
+
+    }
+}
+
+@media(width <= 580px){
+    .eight{
+        padding-left: 10px;
+    }
+    .piton{
+        flex-direction: column;
+    }
+
+    .intmaa{
+        /* width: 100%;
+        height: 700px;
+         */
+}
+}
+
+@media(width <= 580px){
+    .ojota{
+        flex-direction: column;
+    }
+}
+
+@media(width > 580px) and (width <= 1200px){
+    
+}
