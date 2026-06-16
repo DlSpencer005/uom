@@ -116,6 +116,21 @@ ul li i{
 
 .viju{
     width: 620px;
+    animation: bounce 0.8s infinite alternate ease-in-out;
+}
+
+@keyframes bounce {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50px);
+  }
+}
+
+.third{
+    width: 100%;
+    overflow: hidden;
 }
 
 .three{
@@ -123,9 +138,20 @@ ul li i{
     padding-top: 60px;
     padding-bottom: 60px;
     display: flex;
+    width: max-content;
+    animation: scroll 10s linear infinite;
     /* padding-left: 40px; */
     gap: 55px;
     justify-content: center;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
 }
 
 .fourth{
@@ -215,6 +241,10 @@ ul li i{
     padding-top: 50px;
     padding-left: 85px;
 
+    #photo {
+    transition: transform 0.3s ease;
+    }
+    
     .pant{
         display: flex;
         justify-content: space-between;
@@ -406,6 +436,11 @@ ul li i{
     font-size: 0.9em;
     font-family: sans-serif;
     padding-top: 15px;
+    }
+
+    .carousel{
+        width: 100%;
+        overflow: hidden;
     }
 
     .abel{
@@ -677,3 +712,4 @@ ul li i{
 @media(width > 580px) and (width <= 1200px){
     
 }
+

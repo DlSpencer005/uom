@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="uom.css">
-    <link rel="stylesheet" href="../fonts/css/all.min.css">
+     <link rel="stylesheet" href="../fonts/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <title>UOM WEBSITE</title>
 </head>
 <body>
@@ -12,7 +13,7 @@
         <div class="one">
         <nav>
             <div class="lams">
-                <img src="./logo-black css project.png" alt="">
+                <img src="./logo-black css project.png" alt="" id="logss">
             </div>   
     
                 <ul class="yct">
@@ -48,8 +49,13 @@
             <div class="pixel">
                 <img class="viju" src="./slideshow-character1.png" alt=""  >
             </div>
+             <!-- data-aos="fade-down"
+            data-aos-easing="linear"
+            data-aos-duration="1500"> -->
         </div>
-        <div class="three">
+<!-- <marquee behavior="" direction=""> -->
+    <div class="third">
+        <div class="three" > 
             <img src="./brand1.png" alt="">
             <img src="./brand2.png" alt="">
             <img src="./brand3.png" alt="">
@@ -58,6 +64,12 @@
             <img src="./brand6.png" alt="">
             <img src="./brand7.png" alt="">
         </div>
+    </div>
+        
+<!-- </marquee> -->
+
+
+  
         <div class="fourth">
             <div class="tap">
                 <img src="./grid_banner_1.jpg" alt="" width="350px" height="340px">
@@ -84,7 +96,7 @@
             </div>
             <div class="abadiye">
                 <div>
-                    <img src="./product-1-1.jpg" alt="" width="250px">
+                    <img src="./product-1-1.jpg" alt="" width="250px" id="photo">
                     <div class="pant">
                         <small>NIKE</small>
                         <i class="fa-regular fa-heart"></i>
@@ -93,7 +105,7 @@
                     <p>$29</p>
                 </div>
                 <div>
-                    <img src="./product-2-1.jpg" alt="" width="250px">
+                    <img src="./product-2-1.jpg" alt="" width="250px" id="photo">
                     <div class="pant">
                         <small>PUMA</small>
                         <i class="fa-regular fa-heart"></i>
@@ -102,16 +114,16 @@
                     <p>$62</p>
                 </div>
                 <div>
-                    <img src="./product-3-1.jpg" alt="" width="250px">
+                    <img src="./product-3-1.jpg" alt="" width="250px" id="photo">
                     <div class="pant">
-              gl          <small>REEBOK</small>
+                        <small>REEBOK</small>
                         <i class="fa-regular fa-heart"></i>
                     </div>
                     <h5>Indy Icon Clash</h5>
                     <p>$17</p>
                 </div>
                 <div>
-                    <img src="./product-4-1.jpg" alt="" width="250px">
+                    <img src="./product-4-1.jpg" alt="" width="250px" id="photo">
                     <div class="pant">
                         <small>HUMMEL</small>
                         <i class="fa-regular fa-heart"></i>
@@ -139,7 +151,7 @@
                 <small>Low impact for the high powered.</small>
                 <br>
                 <br>
-                <button class="sammy">Shop Now</button>
+                <button class="sammy" onclick="finn()">Shop Now</button>
             </div>
         </div>
         <div class="seven">
@@ -158,6 +170,7 @@
         </div>
         <div class="eight">
             <h1>Featured Products</h1>
+            <!-- marquee behavior="scroll" direction="left"> -->
             <div class="piton">
                 <div>
                     <img class="intmaa" src="./lookbook-bg.jpg" alt="">
@@ -181,7 +194,9 @@
                 <h1 style="font-family: sans-serif; font-weight: 500;">Bestselling Sneakers</h1>
                 <h3>SEE ALL PRODUCTS</h3>
             </div>
-            <div class="abel">
+            <!-- <marquee behavior="scroll" direction="left"> -->
+            <div class="carousel">
+            <div class="abel" id="slider">
                 <div>
                     <img src="./product-6-1.jpg" alt="" width="250px">
                     <div class="pant">
@@ -221,7 +236,51 @@
                         <p style="color: red;">$99</p>
                     </div>
                 </div>
+
+                <div>
+                    <img src="./product-6-1.jpg" alt="" width="250px">
+                    <div class="pant">
+                        <small>NIKE</small>
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <h5>Wildhorse 6</h5>
+                    <p>$29</p>
+                </div>
+                <div>
+                    <img src="./product-7-1.jpg" alt="" width="250px">
+                    <div class="pant">
+                        <small>PUMA</small>
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <h5>Gray Vintage Chair</h5>
+                    <p>$62</p>
+                </div>
+                <div>
+                    <img src="./product-8-1.jpg" alt="" width="250px">
+                    <div class="pant">
+                        <small>REEBOK</small>
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <h5>Indy Icon Clash</h5>
+                    <p>$17</p>
+                </div>
+                <div>
+                    <img src="./product-9-1.jpg" alt="" width="250px">
+                    <div class="pant">
+                        <small>HUMMEL</small>
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <h5>Cableknit Shawl</h5>
+                    <div class="octo">
+                        <p style="text-decoration: line-through;">$129</p>
+                        <p style="color: red;">$99</p>
+                    </div>
+                </div>
+                </div>
+                <!-- </marquee> -->
             </div>
+            </div>
+           
         </div>
         <div class="ten">
             <div class="jayz">
@@ -337,6 +396,12 @@
             </div>
         </div>
     </div>
-    
+    <script src="uom.js"></script>
+    <!-- <script src="sweetalert2.all.min.js"></script> -->
+     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+  AOS.init();
+</script>
 </body>
 </html>
