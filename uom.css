@@ -8,11 +8,15 @@ html{
     scroll-behavior: smooth;
 }
 
+img{
+    max-width: 100%;
+    height: auto;
+} 
+
 nav{
     display: flex;
     justify-content: space-between;
     border: solid 2px  rgb(234, 232, 232);
-    /* position: fixed; */
     width: 100%;
     background-color:  rgb(234, 232, 232);
     border-color: transparent;
@@ -49,6 +53,42 @@ nav ul li a:hover::after{
     width: 70%;
 }
 
+.shop {
+    position: relative;
+}
+
+.shop-dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    list-style: none;
+    background: white;
+    width: 220px;
+    padding: 0;
+}
+
+.shop-dropdown li {
+    padding: 10px;
+}
+
+.shop-dropdown li a {
+    color: black;
+    text-decoration: none;
+}
+
+.show {
+    display: block;
+}
+
+.nav-collapse{
+    display: flex;
+    justify-content: space-between;
+    /* gap: 40px; */
+    /* border: solid 2px  red; */
+    width: 72%;
+}
+
 .lams{
     padding-top: 30px;
     padding-bottom: 20px;
@@ -70,10 +110,18 @@ ul li i{
     padding-right: 30px;
 }
 
+.hamburger {
+    display: none;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+
 .two{
     background-color: rgb(234, 232, 232);
     width: 100%;
-    height: 120vh;
+    min-height: 100vh;
+    height: auto;
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -139,7 +187,7 @@ ul li i{
     padding-bottom: 60px;
     display: flex;
     width: max-content;
-    animation: scroll 10s linear infinite;
+    animation: scroll 8s linear infinite;
     /* padding-left: 40px; */
     gap: 55px;
     justify-content: center;
@@ -458,7 +506,6 @@ ul li i{
     }
 
     p{
-        /* color: blue; */
         padding-top: 10px;
         font-family: sans-serif;
     }
@@ -494,7 +541,6 @@ ul li i{
         flex-wrap: wrap;
         padding-top: 40px;
         gap: 33px;
-        /* justify-content: center; */
         
     }
 
@@ -507,7 +553,6 @@ ul li i{
         display: flex;
         gap: 30px;
         padding-top: 20px;
-        /* justify-content: space-between; */
     }
     small{
         font-family: sans-serif;
@@ -524,12 +569,12 @@ ul li i{
 .eleven{
     border: 2px solid transparent;
     background-color: rgb(228, 226, 226);
-    padding-top: 90px;
-    padding-left: 80px;
+    padding: 90px 40px;
     width: 100%;
-    height: 95vh;
+    min-height: auto;
     display: flex;
-    gap: 100px;
+    flex-wrap: wrap;
+    gap: 50px;
     font-family: sans-serif;
 
     h2{
@@ -575,7 +620,6 @@ ul li i{
     }
     .sabaly{
         display: flex;
-        /* justify-content: center; */
         padding-left: 50px;
         padding-top: 10px;
         gap: 20px;
@@ -612,104 +656,277 @@ ul li i{
     }
 }
 
-@media(width <= 580px){
-    .two .itel h1{
-       font-size: 1.5em;
+/* mobile view */
+/* nav */
+@media screen and (max-width: 768px) {
+
+    nav {
+        align-items: center;
+        padding: 15px;
+        position: relative;
+        width: 100%;
     }
-    .two .itel p{
-        font-size: 1.3em;
+
+    .lams {
+        padding: 0;
     }
-    .two{
-        margin-left: -60px;
+
+    #logss {
+        width: 120px;
+        height: auto;
+    }
+
+    .hamburger {
+        display: block;
+        font-size: 28px;
+        cursor: pointer;
+        padding-right: 10px;
+    }
+
+    .nav-collapse {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: white;
+        box-shadow: 0 5px 15px rgba(0,0,0,.1);
+        z-index: 1000;
+         max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+    }
+
+    .nav-collapse.active {
+        display: block;
+        max-height: 800px;
+    }
+
+    .yct {
+        display: flex;
         flex-direction: column;
-    }  
-    .itel{
-        margin-top: -100px;
-    }  
+        gap: 0;
+        padding: 0;
+        margin: 0;
+        width: 100%;
+    }
+
+    .yct li {
+        width: 100%;
+        padding: 15px 20px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .yct li a {
+        font-size: 15px;
+        display: block;
+    }
+
+    .lead {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        padding: 20px;
+        margin: 0;
+        border-top: 1px solid #eee;
+    }
+
+    .shop-dropdown {
+        position: static;
+        width: 100%;
+        background: #f8f8f8;
+        margin-top: 10px;
+    }
+
+    .shop-dropdown li {
+        padding: 10px 20px;
+        border: none;
+    }
+}
+
+/* second div */
+@media (max-width:768px){
 
     .two{
-        background-color: rgb(234, 232, 232);
-        width: 450px;
-        height: 400px;
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .itel{
+        padding: 50px 20px;
+    }
+
+    .itel h1{
+        font-size: 2.5rem;
     }
 
     .pixel{
-        /* padding-top: 10px; */
+        padding: 20px;
     }
 
     .viju{
-        width: 250px;
-        margin-bottom: 250px;
-        margin-left: -50px;
+        width: 100%;
+        max-width: 400px;
     }
 }
 
-@media(width <= 580px){
+/* fourth div */
+@media (max-width:768px){
+
     .fourth{
-        flex-direction: column;
-        padding-left: 22px;
+        padding:20px;
+        gap:20px;
+    }
+
+    .tap img,
+    .pap img,
+    .map img{
+        width:100%;
+        height:auto;
     }
 }
 
-@media(width <= 580px){
-    .binn{
-        /* height: 300px; */
+   @media (max-width:768px){
+
+    .abadiye{
+        justify-content:center;
+        flex-wrap:wrap;
+        padding-left:20px;
+        gap:20px;
     }
-    .eva{
-        /* left: 2px; */
-        h1{
-            font-size: 1em;
-        }
+
+    .abadiye > div{
+        width:100%;
+        max-width:300px;
     }
 }
 
-@media(width <= 580px){
-    .akpan{
-        display: block;
-    }
-    h3{
-        font-size: 5em;
-    }
-}
+/* eight div */
+@media (max-width:768px){
 
-@media(width <= 580px){
-    .seven{
-        flex-direction: column;
-        align-items: center;
-    }
-}
-@media(width > 580px) and (width <= 1200px){
-    .seven{
-        flex-direction: column;
-        align-items: center;
-    }
-    button{
-
-    }
-}
-
-@media(width <= 580px){
     .eight{
-        padding-left: 10px;
+        padding:20px;
     }
+
     .piton{
-        flex-direction: column;
+        flex-direction:column;
+        align-items:center;
+        gap:30px;
     }
 
     .intmaa{
-        /* width: 100%;
-        height: 700px;
-         */
-}
-}
+        width:100%;
+        height:auto;
+    }
 
-@media(width <= 580px){
-    .ojota{
-        flex-direction: column;
+    .mercy{
+        width:100%;
+        max-width:250px;
     }
 }
 
-@media(width > 580px) and (width <= 1200px){
-    
+/* ninth div */
+@media (max-width:768px){
+
+    .nine{
+        padding:20px;
+    }
+
+    .dismiss{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .abel{
+        overflow-x:auto;
+        gap:20px;
+    }
+
+    .abel > div{
+        min-width:250px;
+    }
 }
 
+/* tenth div */
+@media (max-width:768px){
+
+    .ten{
+        padding:20px;
+    }
+
+    .jayz{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .ojota{
+        justify-content:center;
+    }
+
+    .super img{
+        width:100%;
+    }
+}
+
+/* elenth div */
+ @media (max-width: 768px){
+
+    .eleven{
+        flex-direction: column;
+        padding: 50px 20px;
+        gap: 30px;
+    }
+
+    .place{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    input[type=email]{
+        width: 100%;
+    }
+
+    input[type=text]{
+        width: 100%;
+        text-align: center;
+    }
+
+    .sabali,
+    .sabaly{
+        justify-content: flex-start;
+        padding-left: 0;
+    }
+
+    .llll{
+        gap: 20px;
+    }
+}
+
+/* general responsive adjustments for smaller screens */
+@media (max-width:768px){
+
+    h1{
+        font-size:2rem !important;
+    }
+
+    h2{
+        font-size:1.3rem !important;
+    }
+
+    h3{
+        font-size:1.2rem !important;
+    }
+
+    .akpan,
+    .dismiss,
+    .jayz{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .akpan ul{
+        flex-wrap:wrap;
+        gap:15px;
+    }
+}
