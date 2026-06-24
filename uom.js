@@ -11,8 +11,8 @@ const track = document.querySelector(".three");
 
 
 // using uom logo to reload the webpage when clicked
-logss.addEventListener("click", function() {
-  window.location.href = "uom.html";
+logo.addEventListener("click", function() {
+  window.location.href = "index.html";
 });
 
 // Show dropdown when mouse enters SHOP
@@ -26,23 +26,33 @@ shop.addEventListener("mouseleave", () => {
 });
 
 // change the hamburger icon to an X when the menu is active and change it back to a hamburger when the menu is not active
-hamburger.addEventListener("click", () => {
-    navCollapse.classList.toggle("active");
+if(hamburger && navCollapse){
 
-    if (navCollapse.classList.contains("active")) {
-        icon.classList.remove("fa-bars");
-        icon.classList.add("fa-xmark");
-    } else {
-        icon.classList.remove("fa-xmark");
-        icon.classList.add("fa-bars");
-    }
-});
+    hamburger.addEventListener("click", () => {
+
+        navCollapse.classList.toggle("active");
+
+        if(navCollapse.classList.contains("active")){
+            icon.classList.remove("fa-bars");
+            // "☰"
+            icon.classList.add("fa-xmark");
+            // "✕"
+        }else{
+            icon.classList.remove("fa-xmark");
+            icon.classList.add("fa-bars");
+        }
+
+    });
+
+}
 
 // shop dropdown menu on mobile devices
-shop.addEventListener("click", (e) => {
-    e.preventDefault();
-    dropdown.classList.toggle("show");
-});
+if(window.innerWidth <= 768){
+    shop.addEventListener("click", (e) => {
+        e.preventDefault();
+        dropdown.classList.toggle("show");
+    });
+}
 
 // duplicate div three images
 track.innerHTML += track.innerHTML;
@@ -58,22 +68,8 @@ photo.addEventListener("mouseleave", () => {
 });
 })
 
-// function to animate the slider in div nine
-let position = 0;
-const resetPoint = 480; // width of first set of items
-
-function animate() {
-    position--;
-
-    if (Math.abs(position) >= resetPoint) {
-        position = 0;
-    }
-
-    slider.style.transform = `translateX(${position}px)`;
-    requestAnimationFrame(animate);
-}
-
-animate();
+// duplicate div nine images
+slider.innerHTML += slider.innerHTML;
 
 // function to show a success message when the user clicks the submit button in the contact form
 function finn(){
